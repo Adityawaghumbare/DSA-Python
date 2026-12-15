@@ -1,3 +1,5 @@
+from typing import List
+
 class Solution:
     def shuffle(self, nums: List[int], n: int) -> List[int]:
         ans = []
@@ -7,6 +9,12 @@ class Solution:
             ans.append(nums[i+n])
         
         return ans
+
+obj = Solution()
+nums = [2, 5, 1, 3, 4, 7]
+n = 3
+
+print(obj.shuffle(nums, n))
 
 # SUFFLE THE ARRAY
 # Given the array nums consisting of 2n elements in the form [x1,x2,...,xn,y1,y2,...,yn].

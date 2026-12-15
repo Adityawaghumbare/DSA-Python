@@ -1,3 +1,5 @@
+from typing import List
+
 class Solution:
     def findMaxConsecutiveOnes(self, nums: List[int]) -> int:
         count = 0
@@ -11,6 +13,11 @@ class Solution:
                 count = 0
 
         return max_count
+
+obj = Solution()
+nums = [1, 1, 0, 1, 1, 1]
+
+print(obj.findMaxConsecutiveOnes(nums))
 
 # Max Consecutive Ones
 # Given a binary array nums, return the maximum number of consecutive 1's in the array.
